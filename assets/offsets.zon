@@ -1,0 +1,14 @@
+.{
+    .il2cpp_domain = 0x54D3B38,
+    .il2cpp_thread_attach = 0xA57F60,
+    .ptr_to_string_ansi = 0x1B177330,
+    .set_login_setting_by_json = 0x7B65880,
+    .load_file_delegate_invoke = 0x1AE107E0,
+    .sdk_rsa_keys = .{ 0x510B340, 0x510B348, 0x510B358 },
+    .get_device_fp = 0x1A9BB810,
+    .crypto_str = 0x51364A0,
+    .rsa_create = 0x1B0CA900,
+    .rsa_from_xml_string = 0x1B0CABF0,
+    .rsa_statics = 0x4D74A00,
+    .rsa_statics_id = 0x31F70,
+}

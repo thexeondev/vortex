@@ -69,6 +69,8 @@ const Offsets = struct {
     rsa_from_xml_string: usize,
     rsa_statics: usize,
     rsa_statics_id: usize,
+    dither_alpha_strings: []const usize,
+    refresh_gacha_time_icon: usize,
 
     pub const Name = std.meta.FieldEnum(Offsets);
 };

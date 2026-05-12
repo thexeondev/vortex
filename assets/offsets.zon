@@ -11,4 +11,6 @@
     .rsa_from_xml_string = 0x1B0CABF0,
     .rsa_statics = 0x4D74A00,
     .rsa_statics_id = 0x31F70,
+    .dither_alpha_strings = .{ 0x511C558, 0x511C560 },
+    .refresh_gacha_time_icon = 0x150DB940,
 }

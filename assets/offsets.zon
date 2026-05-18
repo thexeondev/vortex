@@ -13,4 +13,5 @@
     .rsa_statics_id = 0x31A20,
     .dither_alpha_strings = .{ 0x51AD6F8, 0x51AD700 },
     .refresh_gacha_time_icon = 0x1535EED0,
+    .config_is_load_mhy_base = 0xDA5250,
 }

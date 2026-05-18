@@ -4,6 +4,10 @@ pub inline fn offset(g: GameAssembly, comptime name: Offsets.Name) usize {
     return g.base + @field(offsets, @tagName(name));
 }
 
+pub inline fn optionalOffset(g: GameAssembly, comptime name: Offsets.Name) ?usize {
+    return g.base + (@field(offsets, @tagName(name)) orelse return null);
+}
+
 pub inline fn offsetGroup(
     g: GameAssembly,
     comptime name: Offsets.Name,
@@ -71,6 +75,7 @@ const Offsets = struct {
     rsa_statics_id: usize,
     dither_alpha_strings: []const usize,
     refresh_gacha_time_icon: usize,
+    config_is_load_mhy_base: ?usize,
 
     pub const Name = std.meta.FieldEnum(Offsets);
 };

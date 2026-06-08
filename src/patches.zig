@@ -1,3 +1,5 @@
+const log = std.log.scoped(.vortex);
+
 pub fn init(assembly: GameAssembly) !void {
     assembly.attachThread();
 
@@ -8,11 +10,13 @@ pub fn init(assembly: GameAssembly) !void {
     try encryption.init(assembly);
     try ditherless.init(assembly);
     try various.init(assembly);
+
+    log.info("initialized successfully", .{});
 }
 
 pub fn onLoad(assembly: GameAssembly) !void {
     try interceptor.disableMemoryProtection();
-    try sec_engine.init(assembly);
+    try sec_engine.onLoad(assembly);
 }
 
 const various = @import("patches/various.zig");
@@ -23,3 +27,5 @@ const ditherless = @import("patches/ditherless.zig");
 
 const interceptor = @import("interceptor.zig");
 const GameAssembly = @import("GameAssembly.zig");
+
+const std = @import("std");

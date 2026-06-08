@@ -4,8 +4,7 @@ var game_assembly_instance: GameAssembly = undefined;
 
 pub fn onLoad(assembly: GameAssembly) !void {
     game_assembly_instance = assembly;
-    if (assembly.optionalOffset(.config_is_load_mhy_base)) |address|
-        try interceptor.replace(address, isLoadMHYBase);
+    try interceptor.replace(assembly.offset(.config_is_load_mhy_base), isLoadMHYBase);
 }
 
 fn isLoadMHYBase() callconv(.c) bool {

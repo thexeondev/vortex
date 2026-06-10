@@ -4,6 +4,10 @@ pub fn build(b: *Build) void {
 
     const launcher = b.addExecutable(.{
         .name = "velina",
+        .win32_manifest = b.addWriteFiles().add(
+            "launcher.manifest",
+            @embedFile("assets/win32_manifest.xml"),
+        ),
         .root_module = b.createModule(.{
             .root_source_file = b.path("src/launcher.zig"),
             .target = target,
